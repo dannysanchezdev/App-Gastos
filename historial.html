@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial</title>
+    <link rel="stylesheet" href="style.css?v=1.2">
+</head>
+<body>
+    <div class="card" style="max-width: 600px;">
+        <h2>Historial de Gastos</h2>
+        
+        <div class="form-group">
+            <label>Filtrar por fecha</label>
+            <input type="date" id="filtro" onchange="filtrar()">
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Total</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-cuerpo"></tbody>
+            </table>
+        </div>
+
+        <button class="btn-nav" onclick="location.href='index.html'">Volver</button>
+    </div>
+    <script src="historial.js"></script>
+</body>
+</html>

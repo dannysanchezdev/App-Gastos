@@ -1,0 +1,52 @@
+:root {
+    --primary: #4a90e2;
+    --success: #2ecc71;
+    --warning: #f1c40f;
+    --danger: #e74c3c;
+    --bg: #f0f2f5;
+    --card: #ffffff;
+    --text: #2c3e50;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+body { background: var(--bg); display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 { text-align: center; margin-bottom: 20px; color: var(--text); }
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-size: 14px; font-weight: 600; color: #636e72; }
+input, select { width: 100%; padding: 12px; border: 1px solid #dcdde1; border-radius: 10px; outline: none; }
+
+button { width: 100%; padding: 14px; border: none; border-radius: 10px; font-size: 16px; font-weight: 600; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+.btn-save { background: var(--success); color: white; }
+.btn-nav { background: var(--primary); color: white; }
+
+/* Estilos del Calendario */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 15px;
+    text-align: center;
+}
+.calendar-day {
+    padding: 8px 0;
+    font-size: 12px;
+    border-radius: 5px;
+    background: #eee;
+    font-weight: bold;
+}
+.day-name { font-size: 10px; color: #999; text-transform: uppercase; }
+
+/* Colores de Salud Financiera */
+.gastos-bajo { background: #2ecc71 !important; color: white; }    /* Verde */
+.gastos-medio { background: #f1c40f !important; color: white; }   /* Amarillo */
+.gastos-alto { background: #e74c3c !important; color: white; }    /* Rojo */

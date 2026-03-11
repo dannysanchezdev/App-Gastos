@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Gastos</title>
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+    <div class="card">
+        <h2>💰 Mi Cartera</h2>
+        
+        <div style="background: #f8f9fa; padding: 15px; border-radius: 12px; border: 1px dashed #4a90e2; margin-bottom: 20px;">
+            <label>Añadir Dinero (Ingreso Extra)</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="ingresoLibre" placeholder="$0.00">
+                <button class="btn-nav" style="margin-top:0; width: 40%;" onclick="sumarIngreso()">Añadir</button>
+            </div>
+        </div>
+
+        <hr style="margin-bottom: 20px; opacity: 0.2;">
+
+        <h2>Nuevo Gasto</h2>
+        <div class="form-group"><label>Producto</label><input id="producto" type="text"></div>
+        
+        <div class="form-group">
+            <label>Categoría</label>
+            <select id="categoria">
+                <option>Alimento</option>
+                <option>Servicio</option>
+                <option>Producto del Hogar</option>
+                <option>Higiene Personal</option>
+                <option>Gasto Personal</option>
+                <option>Producto para mascota</option>
+            </select>
+        </div>
+
+        <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div><label>Cant.</label><input id="cantidad" type="number" value="1"></div>
+            <div><label>Precio</label><input id="precio" type="number"></div>
+        </div>
+        <div class="form-group"><label>Fecha</label><input id="fecha" type="date"></div>
+
+        <button class="btn-save" onclick="guardar()">Guardar Gasto</button>
+
+        <div class="menu-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top:15px;">
+            <button class="btn-nav" onclick="location.href='dashboard.html'">Dashboard</button>
+            <button class="btn-nav" onclick="location.href='historial.html'">Historial</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

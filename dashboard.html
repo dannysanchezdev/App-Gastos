@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Financiero</title>
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="card" style="max-width: 500px;">
+        <button class="btn-logout" onclick="location.href='index.html'">← Volver</button>
+        <h2>Análisis Mensual</h2>
+        
+        <div class="form-group">
+            <label>Mes:</label>
+            <select id="mesFiltro" onchange="actualizarDashboard()">
+                <option value="0">Enero</option><option value="1">Febrero</option>
+                <option value="2">Marzo</option><option value="3">Abril</option>
+                <option value="4">Mayo</option><option value="5">Junio</option>
+                <option value="6">Julio</option><option value="7">Agosto</option>
+                <option value="8">Septiembre</option><option value="9">Octubre</option>
+                <option value="10">Noviembre</option><option value="11">Diciembre</option>
+            </select>
+        </div>
+
+        <div id="resumen"></div>
+        <canvas id="grafica" style="margin: 20px 0;"></canvas>
+
+        <h3 style="margin-top: 20px; font-size: 15px; text-align: center;">Calendario de Gastos</h3>
+        <div id="calendarioContenedor"></div>
+        
+        <div style="display: flex; justify-content: space-around; font-size: 10px; margin-top: 15px;">
+            <span>🟢 Bajo (<$200)</span>
+            <span>🟡 Medio (<$600)</span>
+            <span>🔴 Alto (>$600)</span>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
